@@ -1,0 +1,39 @@
+/* core/static/core/style.css */
+
+body { 
+    background-color: #f0f2f5; 
+    font-family: 'Segoe UI', sans-serif; 
+    overflow-x: hidden; 
+}
+
+/* SIDEBAR */
+.sidebar {
+    background: linear-gradient(180deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+    color: white; 
+    min-height: 100vh;
+}
+.nav-pills .nav-link { 
+    color: rgba(255,255,255,0.7); 
+    margin: 5px 15px; 
+    border-radius: 10px; 
+}
+.nav-pills .nav-link:hover { 
+    background-color: rgba(255,255,255,0.1); 
+    color: white; 
+}
+.nav-pills .nav-link.active {
+    background: linear-gradient(90deg, #00d2ff 0%, #3a7bd5 100%);
+    color: #fff; 
+    font-weight: 600; 
+    box-shadow: 0 4px 15px rgba(0, 210, 255, 0.4);
+}
+
+/* COURSE CARD */
+.course-card { 
+    transition: transform 0.2s; 
+    border: none; 
+    border-radius: 15px; 
+}
+.course-card:hover { 
+    transform: translateY(-5px); 
+}

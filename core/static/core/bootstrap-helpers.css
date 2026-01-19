@@ -1,0 +1,59 @@
+
+/* Consolidated project CSS (global styles moved from templates' <head> styles)
+   Keep minimal and safe to avoid UI changes. Only moves head-level CSS.
+*/
+
+/* Page base */
+.body-bg, body { background-color: #f0f2f5; font-family: 'Segoe UI', sans-serif; overflow-x: hidden; }
+
+/* Sidebar */
+.sb, .sidebar { background: linear-gradient(180deg, #0f2027 0%, #203a43 50%, #2c5364 100%); color: white; min-height: 100vh; }
+
+/* Nav link styles */
+.nl, .nav-pills .nav-link { color: rgba(255,255,255,0.7); margin: 5px 15px; border-radius: 10px; transition: all 0.3s; }
+.nl:hover, .nav-pills .nav-link:hover { background-color: rgba(255,255,255,0.1); color: white; }
+.nl.active, .nav-pills .nav-link.active { background: linear-gradient(90deg, #00d2ff 0%, #3a7bd5 100%); color: #fff; font-weight: 600; box-shadow: 0 4px 15px rgba(0, 210, 255, 0.4); }
+
+/* Card / table visuals */
+.card-shadow, .table-card { border: none; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); overflow: hidden; }
+.thdr, .table-header { background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%); color: white; }
+
+/* Stat cards and gradients */
+.stat-card { border: none; border-radius: 20px; transition: transform 0.3s; color: white; overflow: hidden; position: relative; }
+.stat-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+.bg-gradient-blue { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+.bg-gradient-green { background: linear-gradient(135deg, #0ba360 0%, #3cba92 100%); }
+.bg-gradient-orange { background: linear-gradient(135deg, #ff758c 0%, #ff7eb3 100%); }
+.icon-bg { background-color: rgba(255,255,255,0.2); padding: 15px; border-radius: 50%; }
+
+/* Form styles */
+.form-header { background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%); color: white; border-top-left-radius: 15px; border-top-right-radius: 15px; }
+.form-control:focus, .form-select:focus { border-color: #2575fc; box-shadow: 0 0 0 0.25rem rgba(37, 117, 252, 0.25); }
+
+/* Course card */
+.course-card { transition: transform 0.2s; border: none; border-radius: 15px; }
+.course-card:hover { transform: translateY(-5px); }
+
+/* Small semantic helpers */
+.no-print { display: inline; }
+.row-center { display: flex; justify-content: center; align-items: center; }
+.cbtn { padding: .25rem .5rem; font-size: .85rem; border-radius: .35rem; }
+
+/* Print safety */
+@media print {
+  .sidebar, .btn, .no-print { display: none !important; }
+  .col-md-10 { width: 100% !important; padding: 0 !important; margin: 0 !important; flex: 0 0 100%; max-width: 100%; }
+  .card { border: none !important; box-shadow: none !important; }
+  body { background-color: white; }
+}
+
+/* Utilities replacing inline body styles */
+.card-bg-white { background: #fff !important; }
+.icon-xl { font-size: 3.5rem !important; }
+.rounded-15 { border-radius: 15px !important; }
+.rounded-bottom-15 { border-bottom-left-radius: 15px !important; border-bottom-right-radius: 15px !important; }
+.textarea-100 { height: 100px !important; }
+.btn-gradient-save { background: linear-gradient(90deg, #6a11cb 0%, #2575fc 100%) !important; border: none !important; }
+.vh-100 { height: 100vh !important; }
+.w-500 { width: 500px !important; }
+
